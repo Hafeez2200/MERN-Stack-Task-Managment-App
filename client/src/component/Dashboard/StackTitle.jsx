@@ -9,7 +9,7 @@ const StackTitle = ({ title }) => {
       gradient: "from-blue-500 to-cyan-500",
       bgGradient: "from-blue-50 to-cyan-50",
       textColor: "text-blue-700",
-      iconBg: "bg-gradient-to-br from-blue-500 to-cyan-500"
+      iconBg: "bg-linear-to-br from-blue-500 to-cyan-500"
     },
     "In Progress": {
       icon: Zap,
@@ -62,6 +62,7 @@ const StackTitle = ({ title }) => {
           <div className={`w-1.5 h-6 bg-gradient-to-b ${config.gradient} rounded-full`}></div>
           <div className={`w-1.5 h-6 bg-gradient-to-b ${config.gradient} rounded-full`}></div>
           <div className={`w-1.5 h-6 bg-gradient-to-b ${config.gradient} rounded-full`}></div>
+
         </div>
           )}
         
