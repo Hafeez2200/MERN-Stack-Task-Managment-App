@@ -25,6 +25,7 @@ const taskSchema = new schema({
         enum: ['yetToStart','inProgress','completed'],
         default: 'yetToStart',
     }
+    
 });
 
 module.exports = mongoose.model('Task',taskSchema);
